@@ -1,0 +1,4 @@
+app:
+  message: "Welcome to PROD environment!"
+server:
+  port: 8080

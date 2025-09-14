@@ -1,0 +1,4 @@
+app:
+  message: "Hello from DEV environment!"
+server:
+  port: 8081

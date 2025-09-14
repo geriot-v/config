@@ -1,0 +1,2 @@
+app:
+  message: "Default message from config server"
